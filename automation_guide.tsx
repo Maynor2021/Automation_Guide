@@ -333,6 +333,7 @@ expect(page.locator("img")).to_have_attribute("alt", "Backpack")`,
     
     checkout = CheckoutPage(authenticated_page)
     checkout.fill_info("John", "Doe", "12345")
+    
     checkout.finish_order()
     
     assert checkout.get_confirmation() == "Thank you for your order!"`,
